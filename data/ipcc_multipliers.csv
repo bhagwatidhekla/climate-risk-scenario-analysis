@@ -1,0 +1,6 @@
+hazard,applies_to,m_1_0,m_1_5,m_2_0,m_4_0,source
+heat,frequency,2.8,4.1,5.6,9.4,"IPCC AR6 WGI SPM Figure SPM.6: 10-year hot temperature extreme over land, times more frequent than 1850-1900"
+flood,frequency,1.3,1.5,1.7,2.7,"IPCC AR6 WGI SPM Figure SPM.6: 10-year heavy one-day precipitation over land"
+water,frequency,1.7,2.0,2.4,4.1,"IPCC AR6 WGI SPM Figure SPM.6: 10-year agricultural and ecological drought in drying regions"
+cyclone,severity,1.0,1.10,1.13,1.20,"Assumption from IPCC AR6 WGI: share of category 4-5 tropical cyclones rises about 10% at 1.5°C, 13% at 2°C and 20% at 4°C (Carbon Brief AR6 summary). 1.0 at 1°C."
+coastal,frequency,1.0,1.3,1.7,3.0,"Assumption informed by IPCC AR6 WGI SPM section B.5: relative sea level rise makes extreme sea level events more frequent. No SPM.6 factor exists for coastal flooding."

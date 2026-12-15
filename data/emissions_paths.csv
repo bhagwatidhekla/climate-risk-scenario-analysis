@@ -1,0 +1,7 @@
+year,case,scope1,scope2,source
+2030,BAU,493423,246972,"SBTi case study pathway.csv (BAU grows 4% a year from FY2025-26)"
+2040,BAU,625299,312979,"SBTi case study pathway.csv"
+2050,BAU,839947,420420,"2045 BAU (690,381 and 345,555) grown 4% a year to 2050 (Data_Issues DI5)"
+2030,Plan,365133,115254,"SBTi case study pathway.csv (net after levers)"
+2040,Plan,150072,0,"SBTi case study pathway.csv"
+2050,Plan,88982,0,"2045 residual held flat to 2050 (Data_Issues DI5)"

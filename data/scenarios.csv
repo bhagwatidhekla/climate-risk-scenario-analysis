@@ -1,0 +1,10 @@
+scenario,year,warming_c,price_usd2010,covered,free_alloc,why
+Net Zero 2050,2030,1.5,60,1,0.70,"Warming: IPCC AR6 SSP1-1.9 near term 1.5. Price below the NGFS Phase V global 2030 range of US$100-260 because NGFS prices are lower in emerging economies. Covered from 2030, 70% free allocation."
+Net Zero 2050,2040,1.6,200,1,0.40,"Warming: SSP1-1.9 mid term 1.6. Price below the NGFS global 2040 range of US$320-430 for an emerging economy."
+Net Zero 2050,2050,1.6,450,1,0.00,"Price: low end of NGFS Asia, Middle East and Africa 2050 range (about US$450-1,200)."
+Delayed Transition,2030,1.5,10,0,0.70,"Current policies until 2030 (NGFS narrative), so no direct coverage for Atul."
+Delayed Transition,2040,1.7,250,1,0.40,"Sudden policy after 2030. Price rises faster than Net Zero to catch up. Covered from 2035."
+Delayed Transition,2050,1.8,500,1,0.00,"Price above Net Zero by 2050 after the late start (NGFS Delayed Transition chart runs to US$400 and above)."
+Current Policies,2030,1.5,10,0,0.70,"NGFS: up to US$10 by 2030. Atul is not an obligated entity under CCTS (sectors notified Oct 2025 and Jan 2026), so no direct cost."
+Current Policies,2040,1.8,15,0,0.40,"Warming between SSP2-4.5 near and mid term."
+Current Policies,2050,2.0,20,0,0.00,"Warming: SSP2-4.5 mid term 2.0. NGFS Current Policies ends near 2.75-3°C by 2100."
