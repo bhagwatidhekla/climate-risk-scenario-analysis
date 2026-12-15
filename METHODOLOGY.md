@@ -8,11 +8,12 @@ IFRS S2 asks a company to describe how resilient its strategy is under climate s
 
 - **IFRS S2 Climate-related Disclosures (ISSB, issued June 2023, effective 1 January 2024); amendments to greenhouse gas disclosures (December 2025, effective 1 January 2027)**: Physical and transition risk, scenario analysis and climate resilience (paragraphs 10 to 22).
 - **TCFD Recommendations of the Task Force on Climate-related Financial Disclosures (June 2017)**: Risk types (acute, chronic, policy, market) and the 2°C or lower scenario.
-- **NGFS Climate Scenarios, Phase V (November 2024), and scenario narratives note (November 2025)**: Three scenarios, carbon price ranges and warming outcomes.
+- **NGFS Climate Scenarios, Phase V (November 2024), and scenario narratives note (November 2025)**: Three scenarios, carbon price ranges and warming outcomes. The November 2025 note covers Net Zero 2050, Current Policies and Fragmented World; Delayed Transition comes from Phase V.
 - **IPCC AR6 Working Group I, Summary for Policymakers (August 2021)**: Warming today and by scenario; change in heat, rain and drought (Figure SPM.6).
 - **ThinkHazard (GFDRR), district reports, read December 2026**: Hazard levels for the five plant districts.
 - **ILO, Working on a Warmer Planet (1 July 2019)**: Working hours lost to heat stress in India.
-- **Carbon Credit Trading Scheme, 2023 (S.O. 2825(E)) and GEI Target Rules, 2025 (G.S.R. 739(E), 8 October 2025), with the January 2026 notification of new sectors**: Atul is not an obligated entity today.
+- **Carbon Credit Trading Scheme, 2023 (S.O. 2825(E)) and GEI Target Rules, 2025 (G.S.R. 739(E), 8 October 2025), with the January 2026 notification of new sectors**: Atul's chlor-alkali plant at Valsad is an obligated entity (CNAOE001GJ): baseline 2.9820, targets 2.9134 (FY2025-26) and 2.7342 (FY2026-27) tCO2e per tonne of equivalent product.
+- **Coromandel International, TCFD report FY2024-25**: Peer comparison: an Indian chemicals and fertiliser maker that publishes a scenario analysis.
 
 ## 3. Company baseline (FY2025-26, standalone, INR crore)
 
@@ -119,6 +120,25 @@ Severe event: 30 days of lost output and 5% of site PPE at the Atul site = Rs 14
 | A18 | severe_downtime | 30.0 days | Severe (about 1-in-100-year) cyclone with storm surge at the Atul site. |
 | A19 | severe_damage | 0.05 share of site PPE | Repair cost of the severe event. |
 
-## 9. Checks
+## 9. How it compares with a real climate risk disclosure
+
+I compared the method with Coromandel International's TCFD report for FY2024-25, a published scenario analysis by an Indian chemicals and fertiliser maker.
+
+| Point | Coromandel (published) | This case study |
+|---|---|---|
+| Scenarios | IEA NZE and STEPS for transition; SSP1-2.6, SSP2-4.5 and SSP5-8.5 for physical | NGFS Net Zero 2050, Delayed Transition and Current Policies, with warming from IPCC AR6 |
+| Sites | 18 locations, desktop review and workshops | 5 plants, ThinkHazard district levels scaled by site factors |
+| Money | Qualitative ratings; reports actual losses (heatwaves Rs 5.65 lakh, water stress Rs 31.56 lakh) | Expected loss, a severe event and carbon cost in INR crore and % of EBITDA to 2050 |
+| Carbon price | None | NGFS price paths converted to rupees, with coverage and free allocation |
+| High warming case | SSP5-8.5 (about 4.4°C by 2100) | Current Policies peaks at 2.0°C by 2050; no 4°C case |
+
+What this shows:
+
+- Coromandel shows that Indian companies are publishing scenario analysis, but in words and ratings. This model puts both risks in rupees. IFRS S2 lets a company pick an approach that fits its situation, and money figures make the resilience assessment easier to test.
+- Coromandel tests a very high warming case (SSP5-8.5). My worst physical case is 2.0°C by 2050. A next step is a high warming stress case to 2050 and 2100.
+- The NGFS November 2025 note covers only Net Zero 2050, Current Policies and Fragmented World. Delayed Transition comes from Phase V (November 2024). The NZ2050 price ranges match the note: US$100 to 260 in 2030, 320 to 430 in 2040 and 500 to 1,250 in 2050 (US$2010).
+- Correction, December 2026: an earlier version said Atul has no plant in the CCTS. The final GEI target notification (G.S.R. 739(E), 8 October 2025) lists Atul's chlor-alkali plant at Valsad (CNAOE001GJ). Baseline output is 33,632 tonnes of equivalent product at 2.982 tCO2e a tonne, with targets of 2.9134 for FY2025-26 and 2.7342 for FY2026-27. A no-change shortfall of about 8,334 credits costs Rs 0.83 crore at Rs 1,000, so the results do not move.
+
+## 10. Checks
 
 The workbook calculates every site, hazard, scenario and year with live formulas. The Checks sheet compares 113 values with `climate_risk.py`. All pass. `climate_risk.checks()` runs 8 more tests in Python.

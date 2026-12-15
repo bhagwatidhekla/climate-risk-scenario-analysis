@@ -59,11 +59,12 @@ Open the workbook in Excel. Blue cells are inputs. Change a value and every shee
 |---|---|
 | IFRS S2 Climate-related Disclosures (ISSB, issued June 2023, effective 1 January 2024); amendments to greenhouse gas disclosures (December 2025, effective 1 January 2027) | Physical and transition risk, scenario analysis and climate resilience (paragraphs 10 to 22) |
 | TCFD Recommendations of the Task Force on Climate-related Financial Disclosures (June 2017) | Risk types (acute, chronic, policy, market) and the 2°C or lower scenario |
-| NGFS Climate Scenarios, Phase V (November 2024), and scenario narratives note (November 2025) | Three scenarios, carbon price ranges and warming outcomes |
+| NGFS Climate Scenarios, Phase V (November 2024), and scenario narratives note (November 2025) | Three scenarios, carbon price ranges and warming outcomes. The November 2025 note covers Net Zero 2050, Current Policies and Fragmented World; Delayed Transition comes from Phase V |
 | IPCC AR6 Working Group I, Summary for Policymakers (August 2021) | Warming today and by scenario; change in heat, rain and drought (Figure SPM.6) |
 | ThinkHazard (GFDRR), district reports, read December 2026 | Hazard levels for the five plant districts |
 | ILO, Working on a Warmer Planet (1 July 2019) | Working hours lost to heat stress in India |
-| Carbon Credit Trading Scheme, 2023 (S.O. 2825(E)) and GEI Target Rules, 2025 (G.S.R. 739(E), 8 October 2025), with the January 2026 notification of new sectors | Atul is not an obligated entity today |
+| Carbon Credit Trading Scheme, 2023 (S.O. 2825(E)) and GEI Target Rules, 2025 (G.S.R. 739(E), 8 October 2025), with the January 2026 notification of new sectors | Atul's chlor-alkali plant at Valsad is an obligated entity (CNAOE001GJ): baseline 2.9820, targets 2.9134 (FY2025-26) and 2.7342 (FY2026-27) tCO2e per tonne of equivalent product |
+| Coromandel International, TCFD report FY2024-25 | Peer comparison: an Indian chemicals and fertiliser maker that publishes a scenario analysis |
 
 ## Note
 
